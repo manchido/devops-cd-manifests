@@ -16,4 +16,4 @@ spec:
       - name: spring-app
         image: localhost:5001/spring-app:8-7870efa8ce019463f8714b98d43e18d42639534a
         ports:
-        - containerPort: 8080
+        - containerPort: 8081
